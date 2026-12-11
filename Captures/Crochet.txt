@@ -1,0 +1,73 @@
+# Verite terrain des crochets. Format : nom_capture c1 c2 c3 c4 (de haut en bas, 0 a 2, ? = illisible / a ne pas evaluer)
+# PREREMPLI avec la lecture de l'outil : donc A VERIFIER (seules les lignes avec un commentaire ont ete confirmees a l'oeil).
+
+bug 1 1 1 2 1
+bug 2 1 1 2 1
+bug 3 1 1 1 2
+bug 4 1 1 0 2
+bug 5 0 0 0 1
+bug 6 0 1 0 0
+bug 7 0 0 0 0
+tueur 01 1 0 1 0
+tueur 02 1 0 1 0
+tueur 03 2 1 0 2
+tueur 04 2 2 2 2
+tueur 05 2 2 0 0
+tueur 06 2 2 0 0
+tueur 07 1 0 0 0
+tueur 08 1 0 0 0
+tueur 09 1 1 1 0
+tueur 10 0 0 0 0
+tueur 11 0 0 0 0
+tueur 12 0 0 0 0
+tueur 13 0 0 0 0
+tueur 14 0 0 0 0
+tueur 15 0 1 0 0
+tueur 16 0 1 0 0
+tueur 17 1 1 0 1
+tueur 18 1 1 1 1
+tueur 19 1 1 0 1
+tueur 20 1 1 0 1
+tueur 21 1 1 0 1
+tueur 22 1 1 0 1
+tueur 23 1 1 1 1
+tueur 24 0 0 0 0
+tueur 25 0 1 0 0
+tueur 26 0 1 1 1
+tueur 27 0 0 1 1
+tueur 28 0 2 0 1
+tueur 29 1 2 2 0
+tueur 30 2 2 2 1
+tueur 31 1 1 1 2
+tueur 32 2 1 2 2   # confirme a l'oeil : survivant 2 = 1, 3 = 2, 4 = 2
+tueur 33 2 1 2 2
+tueur 34 2 1 2 2
+tueur 35 1 2 0 2   # confirme a l'oeil : survivant 3 = 0, 4 = 2
+tueur 36 1 2 1 0
+tueur 37 2 1 1 0
+tueur 38 1 0 2 1
+tueur 39 1 0 1 0
+tueur 40 2 1 1 0
+tueur 41 2 0 1 0   # confirme a l'oeil : survivant 1 = 2
+tueur 42 0 0 1 0
+tueur 43 0 0 1 0
+tueur 44 0 0 1 0
+3eme (1) 2 1 2 2
+3eme (2) 0 0 1 0
+3eme (3) 0 0 1 0
+3eme (4) 0 0 0 1
+3eme (5) 0 0 0 1
+3eme (6) 0 1 0 1
+3eme (7) 1 1 0 1
+3eme (8) 1 1 1 1
+3eme (9) 2 1 2 2
+4eme (1) 0 0 0 0
+4eme (2) 0 0 0 0
+4eme (3) 1 1 0 0
+4eme (4) 0 0 0 0
+4eme (5) 1 1 0 0
+4eme (6) 1 1 0 0
+4eme (7) 0 0 1 0
+4eme (8) 0 0 1 0
+4eme (9) 0 1 0 0
+4eme (10) 0 2 2 1
